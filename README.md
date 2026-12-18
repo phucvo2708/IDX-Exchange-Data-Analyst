@@ -2,6 +2,15 @@
 This repository contains the code and documentation developed during my IDX Exchange Data Analyst Internship. The project focuses on cleaning, analyzing, and visualizing MLS real estate data using Python, Pandas, and Tableau.
 MLS data is confidential, so raw data files and credentials are not included in this public repository
 
+
+# Tableau Public
+
+## Competitive Analysis
+View: [https://public.tableau.com/app/profile/phuc.vo6521/viz/competitive_analysis_17975753105430/SalesVolumebyPropertySubtype](https://public.tableau.com/views/competitive_analysis_17975753105430/SalesVolumebyPropertySubtype?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+## Market Analysis
+View: [https://public.tableau.com/app/profile/phuc.vo6521/viz/market_analysis_17953381391760/ClosedSales](https://public.tableau.com/views/market_analysis_17953381391760/ClosedSales?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 # Week 0:
 *Week 0 focused on setting up the MLS data environment and verifying the monthly CRMLS datasets before analysis.
 
